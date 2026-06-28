@@ -1,0 +1,31 @@
+{
+	"schemaVersion": 1,
+	"id": "crabsoplenty",
+	"version": "${version}",
+	"name": "Crabs o' Plenty",
+	"description": "Adds friendly crab mobs to Minecraft. Starts with a passive red crab.",
+	"authors": [
+		"Griffin Flettre", "Dan Flettre"
+	],
+	"contact": {
+		"homepage": "https://curseforge.com/minecraft/mc-mods",
+		"sources": "https://github.com/flet/crabmod"
+	},
+	"license": "CC0-1.0",
+	"icon": "assets/crabsoplenty/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"com.crabsoplenty.CrabsOPlentyMod"
+		],
+		"client": [
+			"com.crabsoplenty.client.CrabsOPlentyClient"
+		]
+	},
+	"depends": {
+		"fabricloader": ">=0.19.3",
+		"minecraft": ">=26.2",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}

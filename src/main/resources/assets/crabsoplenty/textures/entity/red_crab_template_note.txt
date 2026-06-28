@@ -1,0 +1,20 @@
+Red Crab texture notes
+======================
+
+The crab's skin is red_crab.png in this folder. It is a 64x32 texture mapped to
+the placeholder crab model (a shell body, two claws, two eye-stalks, four legs).
+
+Painting tips:
+1. Keep the file 64x32 and named red_crab.png.
+2. Use a bright red shell base with lighter highlights so it reads at a distance.
+3. Give the eye pixels high contrast so the crab's expression pops.
+4. Save, then rerun ./gradlew runClient to see it in-game.
+
+Custom Blockbench model (when you're ready to replace the placeholder):
+- Build the crab in Blockbench, then File -> Export -> Java Entity (Mojang mapped).
+- That gives you a Java model class. Paste its body into createBodyLayer() in
+  src/client/java/com/crabsoplenty/client/model/RedCrabModel.java and update the
+  part fields / setupAnim to match your new part names.
+- Blockbench can paint the texture too; export it over red_crab.png.
+- Keep the model class name and its LAYER id ("red_crab", "main") the same so the
+  renderer keeps finding it.
